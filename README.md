@@ -1,4 +1,4 @@
-# Sergey Kornialov
+# Sergey Kornilov
 
 **Middle Backend Engineer** • Python • Rust • Distributed Systems • Information Security
 
